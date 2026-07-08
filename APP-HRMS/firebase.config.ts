@@ -6,15 +6,7 @@ import {
 } from "firebase/auth";
 import ReactNativeAsyncStorage from '@react-native-async-storage/async-storage';
 import { Platform } from 'react-native';
-/*
-const firebaseConfig = {
-  apiKey: "AIzaSyA9uFftGImhINJ5pAm0NyUxzx0HGRSTV78",
-  authDomain: "wwit-hrms-project.firebaseapp.com",
-  projectId: "wwit-hrms-project",
-  storageBucket: "wwit-hrms-project.firebasestorage.app",
-  messagingSenderId: "652955134577",
-  appId: "1:652955134577:web:d7043b04a451ab55b909d0"
-};*/
+
 const firebaseConfig = {
   apiKey: process.env.EXPO_PUBLIC_FIREBASE_API_KEY,
   authDomain: process.env.EXPO_PUBLIC_FIREBASE_AUTH_DOMAIN,
